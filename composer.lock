@@ -917,16 +917,16 @@
         },
         {
             "name": "wp-cli/php-cli-tools",
-            "version": "v0.13.4",
+            "version": "v0.13.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/php-cli-tools.git",
-                "reference": "813ab79522b5def68999e9feb8f42bf7b0e2f218"
+                "reference": "e25338e7437d88b879a2f892d9b3ab052e7abad4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/php-cli-tools/zipball/813ab79522b5def68999e9feb8f42bf7b0e2f218",
-                "reference": "813ab79522b5def68999e9feb8f42bf7b0e2f218",
+                "url": "https://api.github.com/repos/wp-cli/php-cli-tools/zipball/e25338e7437d88b879a2f892d9b3ab052e7abad4",
+                "reference": "e25338e7437d88b879a2f892d9b3ab052e7abad4",
                 "shasum": ""
             },
             "require": {
@@ -973,9 +973,9 @@
             ],
             "support": {
                 "issues": "https://github.com/wp-cli/php-cli-tools/issues",
-                "source": "https://github.com/wp-cli/php-cli-tools/tree/v0.13.4"
+                "source": "https://github.com/wp-cli/php-cli-tools/tree/v0.13.5"
             },
-            "time": "2026-12-14T17:13:52+00:00"
+            "time": "2026-12-24T10:16:36+00:00"
         }
     ],
     "packages-dev": [
